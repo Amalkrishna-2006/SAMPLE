@@ -12,7 +12,7 @@ header {
 }
 
 nav {
-    background-color: yellow;
+    background-color: lightgreen;
 }
 
 nav ul {
@@ -34,6 +34,8 @@ nav ul li a {
 .content {
     text-align: center;
     padding: 30px;
+    font-family:roboto;
+    font-size:32px;
 }
 
 .features {
